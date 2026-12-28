@@ -1,0 +1,8 @@
+Practice image URLs (https) supplied for the VirtualWorks task:
+
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-2.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-3.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-4.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-5.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-6.png
