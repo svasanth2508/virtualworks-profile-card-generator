@@ -43,8 +43,8 @@ Open **http://127.0.0.1:5000** in your browser.
 `POST /profile` accepts:
 ```json
 {
-  "name": "Asha Verma",
-  "bio": "Final-year student who enjoys UI design, chess and filter coffee.",
+  "name": "Vasanth S",
+  "bio": "Student who enjoys UI design, chess and filter coffee.",
   "image_url": "https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png"
 }
 ```
