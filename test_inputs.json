@@ -1,0 +1,55 @@
+[
+  {
+    "case": "valid profile",
+    "body": {
+      "name": "Asha Verma",
+      "bio": "Learning UI design and building useful things.",
+      "image_url": "https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png"
+    },
+    "expect": 200
+  },
+  {
+    "case": "HTML is returned as text for safe browser rendering",
+    "body": {
+      "name": "Tom & Jerry <3",
+      "bio": "<b>hi</b>",
+      "image_url": "https://virtualwork.in/project-files/full-stack-development/avatars/avatar-2.png"
+    },
+    "expect": 200
+  },
+  {
+    "case": "missing name",
+    "body": {
+      "bio": "A short bio.",
+      "image_url": "https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png"
+    },
+    "expect": 400
+  },
+  {
+    "case": "bio exceeds 280 characters",
+    "body": {
+      "name": "Asha",
+      "bio": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "image_url": "https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png"
+    },
+    "expect": 400
+  },
+  {
+    "case": "HTTP image URL is rejected",
+    "body": {
+      "name": "Asha",
+      "bio": "A short bio.",
+      "image_url": "http://example.com/avatar.png"
+    },
+    "expect": 400
+  },
+  {
+    "case": "empty bio is rejected",
+    "body": {
+      "name": "Asha",
+      "bio": "   ",
+      "image_url": "https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png"
+    },
+    "expect": 400
+  }
+]
